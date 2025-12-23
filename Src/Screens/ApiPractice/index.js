@@ -11,6 +11,7 @@ import { Styles } from './style'
 const ApiPractice = () => {
 
     const [claimsData, setClaimsData] = useState("")
+    console.log("change")
 
     const fetchClaims = async () => {
 
